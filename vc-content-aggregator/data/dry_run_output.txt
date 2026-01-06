@@ -1,0 +1,682 @@
+[dotenv@17.2.3] injecting env (2) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+DEBUG: Script Start - Initializing...
+Starting VC Content Aggregator...
+Processing BVP Atlas...
+Fetching https://www.bvp.com/atlas...
+Length of HTML after cleanup: 515227
+Error fetching HTML for BVP Atlas: GoogleGenerativeAIFetchError: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:434:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async makeRequest (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:403:9)
+    at async generateContent (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:867:22)
+    at async HtmlFetcher.fetch (/Applications/Anti-Gravity/vc-content-aggregator/dist/fetcher/html.js:44:28)
+    at async main (/Applications/Anti-Gravity/vc-content-aggregator/dist/index.js:44:24) {
+  status: 404,
+  statusText: 'Not Found',
+  errorDetails: undefined
+}
+⚠️ DRY RUN: Falling back to MOCK data for BVP Atlas
+Processing Seed to Scale...
+Fetching https://www.seedtoscale.com/...
+Length of HTML after cleanup: 233450
+Error fetching HTML for Seed to Scale: GoogleGenerativeAIFetchError: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:434:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async makeRequest (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:403:9)
+    at async generateContent (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:867:22)
+    at async HtmlFetcher.fetch (/Applications/Anti-Gravity/vc-content-aggregator/dist/fetcher/html.js:44:28)
+    at async main (/Applications/Anti-Gravity/vc-content-aggregator/dist/index.js:44:24) {
+  status: 404,
+  statusText: 'Not Found',
+  errorDetails: undefined
+}
+⚠️ DRY RUN: Falling back to MOCK data for Seed to Scale
+Processing Sequoia Stories...
+Fetching https://www.sequoiacap.com/stories/?_story-category=perspective...
+Length of HTML after cleanup: 109784
+Error fetching HTML for Sequoia Stories: GoogleGenerativeAIFetchError: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:434:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async makeRequest (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:403:9)
+    at async generateContent (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:867:22)
+    at async HtmlFetcher.fetch (/Applications/Anti-Gravity/vc-content-aggregator/dist/fetcher/html.js:44:28)
+    at async main (/Applications/Anti-Gravity/vc-content-aggregator/dist/index.js:44:24) {
+  status: 404,
+  statusText: 'Not Found',
+  errorDetails: undefined
+}
+⚠️ DRY RUN: Falling back to MOCK data for Sequoia Stories
+Processing Menlo Perspectives...
+Fetching https://menlovc.com/perspective/...
+Error fetching HTML for Menlo Perspectives: AxiosError: Request failed with status code 403
+    at settle (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/axios/dist/node/axios.cjs:2106:12)
+    at BrotliDecompress.handleStreamEnd (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/axios/dist/node/axios.cjs:3491:11)
+    at BrotliDecompress.emit (node:events:508:28)
+    at endReadableNT (node:internal/streams/readable:1701:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+    at Axios.request (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/axios/dist/node/axios.cjs:4731:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async HtmlFetcher.fetch (/Applications/Anti-Gravity/vc-content-aggregator/dist/fetcher/html.js:18:30)
+    at async main (/Applications/Anti-Gravity/vc-content-aggregator/dist/index.js:44:24) {
+  code: 'ERR_BAD_REQUEST',
+  config: {
+    transitional: {
+      silentJSONParsing: true,
+      forcedJSONParsing: true,
+      clarifyTimeoutError: false
+    },
+    adapter: [ 'xhr', 'http', 'fetch' ],
+    transformRequest: [ [Function: transformRequest] ],
+    transformResponse: [ [Function: transformResponse] ],
+    timeout: 0,
+    xsrfCookieName: 'XSRF-TOKEN',
+    xsrfHeaderName: 'X-XSRF-TOKEN',
+    maxContentLength: -1,
+    maxBodyLength: -1,
+    env: { FormData: [Function], Blob: [class Blob] },
+    validateStatus: [Function: validateStatus],
+    headers: Object [AxiosHeaders] {
+      Accept: 'application/json, text/plain, */*',
+      'Content-Type': undefined,
+      'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36',
+      'Accept-Encoding': 'gzip, compress, deflate, br'
+    },
+    method: 'get',
+    url: 'https://menlovc.com/perspective/',
+    allowAbsoluteUrls: true,
+    data: undefined
+  },
+  request: <ref *1> ClientRequest {
+    _events: [Object: null prototype] {
+      abort: [Function (anonymous)],
+      aborted: [Function (anonymous)],
+      connect: [Function (anonymous)],
+      error: [Function (anonymous)],
+      socket: [Function (anonymous)],
+      timeout: [Function (anonymous)],
+      finish: [Function: requestOnFinish]
+    },
+    _eventsCount: 7,
+    _maxListeners: undefined,
+    outputData: [],
+    outputSize: 0,
+    writable: true,
+    destroyed: true,
+    _last: true,
+    chunkedEncoding: false,
+    shouldKeepAlive: false,
+    maxRequestsOnConnectionReached: false,
+    _defaultKeepAlive: true,
+    useChunkedEncodingByDefault: false,
+    sendDate: false,
+    _removedConnection: false,
+    _removedContLen: false,
+    _removedTE: false,
+    strictContentLength: false,
+    _contentLength: 0,
+    _hasBody: true,
+    _trailer: '',
+    finished: true,
+    _headerSent: true,
+    _closed: true,
+    _header: 'GET /perspective/ HTTP/1.1\r\n' +
+      'Accept: application/json, text/plain, */*\r\n' +
+      'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36\r\n' +
+      'Accept-Encoding: gzip, compress, deflate, br\r\n' +
+      'Host: menlovc.com\r\n' +
+      'Connection: keep-alive\r\n' +
+      '\r\n',
+    _keepAliveTimeout: 0,
+    _onPendingData: [Function: nop],
+    agent: Agent {
+      _events: [Object: null prototype],
+      _eventsCount: 2,
+      _maxListeners: undefined,
+      options: [Object: null prototype],
+      defaultPort: 443,
+      protocol: 'https:',
+      requests: [Object: null prototype] {},
+      sockets: [Object: null prototype] {},
+      freeSockets: [Object: null prototype],
+      keepAliveMsecs: 1000,
+      keepAlive: true,
+      maxSockets: Infinity,
+      maxFreeSockets: 256,
+      scheduling: 'lifo',
+      maxTotalSockets: Infinity,
+      totalSocketCount: 3,
+      agentKeepAliveTimeoutBuffer: 1000,
+      maxCachedSessions: 100,
+      _sessionCache: [Object],
+      Symbol(shapeMode): false,
+      Symbol(kCapture): false
+    },
+    socketPath: undefined,
+    method: 'GET',
+    maxHeaderSize: undefined,
+    insecureHTTPParser: undefined,
+    joinDuplicateHeaders: undefined,
+    path: '/perspective/',
+    _ended: true,
+    res: IncomingMessage {
+      _events: [Object],
+      _readableState: [ReadableState],
+      _maxListeners: undefined,
+      socket: [TLSSocket],
+      httpVersionMajor: 1,
+      httpVersionMinor: 1,
+      httpVersion: '1.1',
+      complete: true,
+      rawHeaders: [Array],
+      rawTrailers: [],
+      joinDuplicateHeaders: undefined,
+      aborted: false,
+      upgrade: false,
+      url: '',
+      method: null,
+      statusCode: 403,
+      statusMessage: 'Forbidden',
+      client: [TLSSocket],
+      _consuming: true,
+      _dumped: false,
+      req: [Circular *1],
+      _eventsCount: 4,
+      responseUrl: 'https://menlovc.com/perspective/',
+      redirects: [],
+      Symbol(shapeMode): true,
+      Symbol(kCapture): false,
+      Symbol(kHeaders): [Object],
+      Symbol(kHeadersCount): 48,
+      Symbol(kTrailers): null,
+      Symbol(kTrailersCount): 0
+    },
+    aborted: false,
+    timeoutCb: [Function: emitRequestTimeout],
+    upgradeOrConnect: false,
+    parser: null,
+    maxHeadersCount: null,
+    reusedSocket: false,
+    host: 'menlovc.com',
+    protocol: 'https:',
+    _redirectable: Writable {
+      _events: [Object],
+      _writableState: [WritableState],
+      _maxListeners: undefined,
+      _options: [Object],
+      _ended: true,
+      _ending: true,
+      _redirectCount: 0,
+      _redirects: [],
+      _requestBodyLength: 0,
+      _requestBodyBuffers: [],
+      _eventsCount: 3,
+      _onNativeResponse: [Function (anonymous)],
+      _currentRequest: [Circular *1],
+      _currentUrl: 'https://menlovc.com/perspective/',
+      _timeout: null,
+      Symbol(shapeMode): true,
+      Symbol(kCapture): false
+    },
+    Symbol(shapeMode): false,
+    Symbol(kCapture): false,
+    Symbol(kBytesWritten): 0,
+    Symbol(kNeedDrain): false,
+    Symbol(corked): 0,
+    Symbol(kChunkedBuffer): [],
+    Symbol(kChunkedLength): 0,
+    Symbol(kSocket): TLSSocket {
+      _tlsOptions: [Object],
+      _secureEstablished: true,
+      _securePending: false,
+      _newSessionPending: false,
+      _controlReleased: true,
+      secureConnecting: false,
+      _SNICallback: null,
+      servername: 'menlovc.com',
+      alpnProtocol: false,
+      authorized: true,
+      authorizationError: null,
+      encrypted: true,
+      _events: [Object: null prototype],
+      _eventsCount: 9,
+      connecting: false,
+      _hadError: false,
+      _parent: null,
+      _host: 'menlovc.com',
+      _closeAfterHandlingError: false,
+      _readableState: [ReadableState],
+      _writableState: [WritableState],
+      allowHalfOpen: false,
+      _maxListeners: undefined,
+      _sockname: null,
+      _pendingData: null,
+      _pendingEncoding: '',
+      server: undefined,
+      _server: null,
+      ssl: null,
+      _requestCert: true,
+      _rejectUnauthorized: true,
+      timeout: 0,
+      parser: null,
+      _httpMessage: [Circular *1],
+      autoSelectFamilyAttemptedAddresses: [Array],
+      write: [Function: writeAfterFIN],
+      Symbol(alpncallback): null,
+      Symbol(res): null,
+      Symbol(verified): true,
+      Symbol(pendingSession): null,
+      Symbol(async_id_symbol): 452,
+      Symbol(kHandle): null,
+      Symbol(lastWriteQueueSize): 0,
+      Symbol(timeout): Timeout {
+        _idleTimeout: -1,
+        _idlePrev: null,
+        _idleNext: null,
+        _idleStart: 6673,
+        _onTimeout: null,
+        _timerArgs: undefined,
+        _repeat: null,
+        _destroyed: true,
+        Symbol(refed): false,
+        Symbol(kHasPrimitive): false,
+        Symbol(asyncId): 454,
+        Symbol(triggerId): 0,
+        Symbol(kAsyncContextFrame): undefined
+      },
+      Symbol(kBuffer): null,
+      Symbol(kBufferCb): null,
+      Symbol(kBufferGen): null,
+      Symbol(shapeMode): true,
+      Symbol(kCapture): false,
+      Symbol(kSetNoDelay): false,
+      Symbol(kSetKeepAlive): true,
+      Symbol(kSetKeepAliveInitialDelay): 60,
+      Symbol(kBytesRead): 8004,
+      Symbol(kBytesWritten): 297,
+      Symbol(connect-options): [Object]
+    },
+    Symbol(kOutHeaders): [Object: null prototype] {
+      accept: [Array],
+      'user-agent': [Array],
+      'accept-encoding': [Array],
+      host: [Array]
+    },
+    Symbol(errored): null,
+    Symbol(kHighWaterMark): 65536,
+    Symbol(kRejectNonStandardBodyWrites): false,
+    Symbol(kUniqueHeaders): null
+  },
+  response: {
+    status: 403,
+    statusText: 'Forbidden',
+    headers: Object [AxiosHeaders] {
+      date: 'Mon, 08 Dec 2025 13:50:30 GMT',
+      'content-type': 'text/html; charset=UTF-8',
+      'transfer-encoding': 'chunked',
+      connection: 'close',
+      'accept-ch': 'Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA',
+      'cf-mitigated': 'challenge',
+      'critical-ch': 'Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA',
+      'cross-origin-embedder-policy': 'require-corp',
+      'cross-origin-opener-policy': 'same-origin',
+      'cross-origin-resource-policy': 'same-origin',
+      'origin-agent-cluster': '?1',
+      'permissions-policy': 'accelerometer=(),browsing-topics=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),interest-cohort=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=()',
+      'referrer-policy': 'same-origin',
+      'server-timing': 'chlray;desc="9aacbb72adcb1ec2"',
+      'x-content-type-options': 'nosniff',
+      'x-frame-options': 'SAMEORIGIN',
+      'cache-control': 'private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0',
+      expires: 'Thu, 01 Jan 1970 00:00:01 GMT',
+      'set-cookie': [Array],
+      vary: 'Accept-Encoding',
+      server: 'cloudflare',
+      'cf-ray': '9aacbb72adcb1ec2-BLR',
+      'alt-svc': 'h3=":443"; ma=86400'
+    },
+    config: {
+      transitional: [Object],
+      adapter: [Array],
+      transformRequest: [Array],
+      transformResponse: [Array],
+      timeout: 0,
+      xsrfCookieName: 'XSRF-TOKEN',
+      xsrfHeaderName: 'X-XSRF-TOKEN',
+      maxContentLength: -1,
+      maxBodyLength: -1,
+      env: [Object],
+      validateStatus: [Function: validateStatus],
+      headers: [Object [AxiosHeaders]],
+      method: 'get',
+      url: 'https://menlovc.com/perspective/',
+      allowAbsoluteUrls: true,
+      data: undefined
+    },
+    request: <ref *1> ClientRequest {
+      _events: [Object: null prototype],
+      _eventsCount: 7,
+      _maxListeners: undefined,
+      outputData: [],
+      outputSize: 0,
+      writable: true,
+      destroyed: true,
+      _last: true,
+      chunkedEncoding: false,
+      shouldKeepAlive: false,
+      maxRequestsOnConnectionReached: false,
+      _defaultKeepAlive: true,
+      useChunkedEncodingByDefault: false,
+      sendDate: false,
+      _removedConnection: false,
+      _removedContLen: false,
+      _removedTE: false,
+      strictContentLength: false,
+      _contentLength: 0,
+      _hasBody: true,
+      _trailer: '',
+      finished: true,
+      _headerSent: true,
+      _closed: true,
+      _header: 'GET /perspective/ HTTP/1.1\r\n' +
+        'Accept: application/json, text/plain, */*\r\n' +
+        'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36\r\n' +
+        'Accept-Encoding: gzip, compress, deflate, br\r\n' +
+        'Host: menlovc.com\r\n' +
+        'Connection: keep-alive\r\n' +
+        '\r\n',
+      _keepAliveTimeout: 0,
+      _onPendingData: [Function: nop],
+      agent: [Agent],
+      socketPath: undefined,
+      method: 'GET',
+      maxHeaderSize: undefined,
+      insecureHTTPParser: undefined,
+      joinDuplicateHeaders: undefined,
+      path: '/perspective/',
+      _ended: true,
+      res: [IncomingMessage],
+      aborted: false,
+      timeoutCb: [Function: emitRequestTimeout],
+      upgradeOrConnect: false,
+      parser: null,
+      maxHeadersCount: null,
+      reusedSocket: false,
+      host: 'menlovc.com',
+      protocol: 'https:',
+      _redirectable: [Writable],
+      Symbol(shapeMode): false,
+      Symbol(kCapture): false,
+      Symbol(kBytesWritten): 0,
+      Symbol(kNeedDrain): false,
+      Symbol(corked): 0,
+      Symbol(kChunkedBuffer): [],
+      Symbol(kChunkedLength): 0,
+      Symbol(kSocket): [TLSSocket],
+      Symbol(kOutHeaders): [Object: null prototype],
+      Symbol(errored): null,
+      Symbol(kHighWaterMark): 65536,
+      Symbol(kRejectNonStandardBodyWrites): false,
+      Symbol(kUniqueHeaders): null
+    },
+    data: `<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width <= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+");background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}</style><meta http-equiv="refresh" content="360"></head><body><div class="main-wrapper" role="main"><div class="main-content"><noscript><div class="h2"><span id="challenge-error-text">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script>(function(){window._cf_chl_opt = {cvId: '3',cZone: 'menlovc.com',cType: 'managed',cRay: '9aacbb72adcb1ec2',cH: 'aOJjMut5L2s9z5O2CmK4gUDksjD1ER5JON92gjXkocE-1765201830-1.2.1.1-I5Cp8CkGuSg9oopXOSrwUaZdgXfpJXA0ngrxGzX9SToNHGPlcNyr1OiG5LI3wvsM',cUPMDTk:"\\/perspective\\/?__cf_chl_tk=HK4PEpBMe2WxydimajWneJrAzHd6KKXlHCf1AQy1p9w-1765201830-1.0.1.1-b0mkCBVyv.vz6fxMfhjHiM8LX2RLdeROsa2wxKX5Gro",cFPWv: 'g',cITimeS: '1765201830',cTplC:0,cTplV:5,cTplB: '0',fa:"\\/perspective\\/?__cf_chl_f_tk=HK4PEpBMe2WxydimajWneJrAzHd6KKXlHCf1AQy1p9w-1765201830-1.0.1.1-b0mkCBVyv.vz6fxMfhjHiM8LX2RLdeROsa2wxKX5Gro",md: 'uk6XWXXzymacuVgmN0Tgbx2tMhyqtbk5bIcZ_nOGsIY-1765201830-1.2.1.1-w3jjFUEj8I6HnUyyxHNgBOk0HGsY6QOby.IBgogOdMEIskc4kcoho3jIoWctM9gsw4p99W4nxK54T3ZYaD9lyqkiMW27axG4TMHuU5_wiwEhDYes_vXKp.YKvKtcehMju4zlhOA0YwXDyq6dBxqB_SvmFaa5lY21TEEYbJqyxudM98p3NycHB64eOPq4fVaTdW7kR6oMZVeyMTkAV9eLlNhBSptlfGvdwBvqjHVYMJbTW9bNdD1GqipZDfDKz69jusJiILlt9bp3wWaqORbsVzkY2iSOrFJlN_fvY1seSfrQSMPDZMRVt19ajvC.8BpXVBF6dStI803Mh0nASueNMzjQxgRHyVXtn7aliAu6RjSBWIX7D7JT.7YaI9RKvIbFFid17N6RgUydwDVft2L1.P64f3R0D.tGff.rIF7bPZo0TkOD4zWZjEOHB0S_h1SDcGjEFNdF64gOUp3GIPByX4QKgcLMRAulz1TNro1MjcJkC85vcerelKvlEqDWJxRpHdt5rI_wjRkZqSR.LLIin4L4AAtimhf_VAYjekp7IJfH2MGSHeHQS28KF_4THg2NSd.cgWAw1Ac1fU2tfFwT8Oz1TB4iuRTKJ_V09BKkypqyZpv4atvmI48Cr8D.Lj1ni.xWdUMUNZa9CU5N5OQdKQ7LxQm2K.6YOU.602ZMwN4SW2e_idncl6zFqRYzB7ORfjp.wfeUCe6b11JN7WX2Gbzrc5DOYzYxnKgDxwq4RNa1fOQNWYIVs5X8GRFutJvLzR0YxJcBguF6t5uvVU7J5Zv0XERFQA4RgAYPLANgvlbjLwi9edqivSqIaZpvNpx5k6DsLZV9Osw2.u_3uJU2g_432edxxL96fGwAxrNO0qBSjf7BJx3ZC0EBFDH0QxqU63RPHgxHJA0CBCPgxgnIQsWW83cUCsFEA0xj8P4.nGgZWhk_0CzxAW6BP8SMz30jOrFrWSzhpmBh0_MQcbHklQqHRL_m_ftuhKwgxqI13zHVcHtfTTjV.dEZQWd6Hv90t3qpoGGYMc41d60QjpmbJYceUlTbXlZpuTa_VJaF4MOisoxAr58O_ICN_HkOzqCxJe6G_ZTiNzqoOoCi.KUUXw',mdrd: 'BqF19GNTDrRTEh7fr8iTYDwh4mfp4OxnGjaQ2uKoZxg-1765201830-1.2.1.1-w0ZfVtf66slrgm77GtdsIz9QzeypUFL7p2OwsOo92SqsR7HG1g5Op1Lo.UziDxWa12sv_EeB_Dgc.vLbLiOMVjoOvmKmdP8ZN63LGMWiJfQRXVMxuBTD.1GD0gfB8BCzJfoa_uT2mbM.PhKx9FXHuJGhZo0rEztCES7ZRXnZvyQv4e89DTCOfmkExQy1JU_JW7ov.SkHPU6_ir3J3MR2y6G5q2N0kCch1aPGnx2dT42GKhy6i6VeqALUpRcCXs3JGPu.UYZW18dxOyDgP_D7KpQkjW2.Ssjgug22rwyGawAynCz3k2HjW20ykc02DjQE0Pwu7UArNYH7mQALGNB_1_Saot5MKue6ivqa8zvJDS4N.gO9lfvzEpb1Oa12pfLUBHhjgOWoe5ydiyFjmuYKiKn0CycJe0n8QgLTZdp3qTjNct4CkLpplxpBNp84EWtcWnniCmKy.VtJhgNTemJzBfkJjub_ofAxvT8UHLQ8a1QgJbdcqRgWJWP.kw8.yFqaeajQiutF2PFWEuGtkwoPg6NhNC4cogciIremU5ybUiFUmIPgm55nVPLL_P5QEJPE3PpxgQj3_sd.bs.mNpjofk465FTRXxDaBJXvRRJGiy0.7uRqAShFa8HC7GUyUEyZYXzuhopO4EIFw4HipckUFzY0Sk.Ieu8Xk05ybvMdYNQZDbtngItilDa9wMaZQZGIrnqmeySJ0yKd6zg7MnUkPzQ1P2_S_XhZdSEdwREOkbmqn0Pf4IDaCHZiXnU5m4LZPs61aw2.ipDrV54sb8gVkeLJUNDltySQ0p18t0EVLk1NDDHekOUGHZrZjtKS94reiN7ajAokqvjIVitHfRrezzz5wX8ZL5yuj__OsAEt9ohCEHWob0H4xGpJ.ZYg3ofOB.3vo0sYMwpQ8JASNHd5uJqe3rZppi842L8fwhgZ288GRXIUm8YE42N.hFeII2odg6YAih9Wo_vbaXz_CM0.jg3C1uHgoOx.eXoa8K0r7swd2x9.PWBnqYqWvrfB9LxK3JInFCk_1OGBJ2LW4uqYuCMPlS5JE6wsV465y3jtnXPUR5w3W5xf33wtLlUnG9AgUhSQ.LZbA8E1wwWgJFf9iDdrMXxLwkV21I7angom3MqM7EhNLVxW4hZKAiEPg4f..K4nJTaWRLPg7G23FycmJrJtwZzR81.NL.jgQBfkxFp7yrWyxabQCw4kHRA_CZ4GFiB7q95oirLBi.afR95nRLNmWIL85BV_jynLkj_TVtdhfwPU3imJPyXHTnfxRuNt8zwtwl1E8s2.aikIfd0kOo8fHMOEd5_dYx7ADiIZXM3L4.HbQsf6YDI0XZUGs4wpCLZp9v.Fhu0fUK.XWRmZ_DAKt1jTg1L4QGXpDMzSRNL7TN7wI7Y_eDYEl3_wtkIEH66cW04Y3xIpvOv65C5g5gXhoF9yaZ8YxO9GfWd3tCOUnftWMS4JgAc3bPMKZP.v0agTLQO_jhBxZAApAOumchTaUUpwZb0KwxlOFllansuLygBl9XRDoLZRVjpTRMWf6gS7ir94ML1iCwbNWuXCfULgddEu6OYzGTb4DBdtaelhCLHsuLhT3k_bD90ROpGao4_dFKJTilWrqi.59SGdoRdEFkib7ZdpTzLZ7dUHI3WEj010TBEbby1_7rZdzNX4OdG2Ia6Y5PjrMEEPMzgVAhZEa2CroZS.w_o2FHYW6D8FO9MwLr0K25btqlVeLOSBW9O0Rj2j9k_VKg2k4Pv7TDp0tTO2h1rehWmMIrY1ZxhjXFeg9Q8DUrBgWL69Ocr1euOt_TF1R5_nL5oLuNsO.DoEmL96EVLtFknDT47LaaJMcXRKTCz6Q05vMeZmR86SXqQ6Rpty7uaiuu6ipGzrHOUCwTFt9Uch15g3dEgud3NRL0jQTDlzZ9eq4L2rsN3AJWtW11b3WTBn0.KSFyejsM21EaTWjmr0wUecdy3kGZmt1eor1CSCWk0pbeCMvL0Ry3HAuXnbeSAcnXelsnvJ1MYStR5Y8F15ZH4JklVkmE_39AEew.jHJq4skNl8hiot76BL7GQ2ifqiLcCuao1cDmNEo7M0sJK3eN_R2MTL7aVncozXnaJaGi.VceT8LepS6n6u2hsMrp_wu.3st.xS.8Ou4sDhgRHtnhnhVrQFxuNv6DEIIQC_6rBGmtuboQG1sykT6dmFqU5dU.Fl5JJM3Mj82XYnkex3nG56mzyupXPN_UGTJLcb3XEyw4_IH3.1GhNkAoeBh5cYIG7HR2VsSslitglhAkVmeSCu3CCa36hRNlUyuyx.WWAh3axOF25ecc9QDWb_PIPXkDYfokbNBcq9lfyd7wt0R5n6kSAP1vTUrd.UXgTNBYNydNVg_eB5jofE6Xx16wjuxC3SvlUNO8Nc17UzPctWSPTXTonJKBK.LJ9rLBBQvNR5A4fyyNUNqx6itLQULiUVvIXbuFLRV0auG.3HlTIWM09yEIA_EbIJKLHWiCBeWmGhzsHe8mmJcaZ1bto7y8rJmC0c05LMo4Ecl5dTLj_kHc4r.22imCadzmQb9Vl.jxCyq2NUTY.49cQt0KvHasZMjKmlgDtyjY2MCiTA5eFv7tDseNm7d1Av7nNytzcoqNxDl2LFYm1yA0T8LVjCBKugBopAP.i_k5vHGSGaL5C5WltBoEEFqb.Xeias6vNVUf5t52cQgeolvXFIIpiTEUR3zlGhZHXJpU1ApXOiMF6w19RMMjQ._vsdK9NHJHQxprPsJzdstlxy7AW5IX61jY0mGCMs5bfRpttig1SNT.j0Neqwe_HIWrk80GO1pmiPxWLwngQ5ikQGaRUF.cyyq0c_qmy9ylZJLj0h8DzCJNBEeasT4mR3UaTGXsfLVPgAUO2ELBVmPTlAZuDHVLyJkbVXapYXkbw903cR4nylopD0g87U8_sG6lkVofnaUGGmdED9sViQhOWb7HhHmgSle2QguatZI56FgGjykhf749VvAsPPIjQaqNxw2vAeVYhxNxKhOe9vgsFDdnFgSdiuQhnLSIWQejPyBH2BdbIWqdDMIklBMDaSWKgBmUuFVhhqSpt290XTKryi8BlSZLwXFWg3NMjydforSI2besPh8yuzTRie4aDLlY_jZsV7LEwQtjjuAJqRzII7QnLJIUa5eREWmpgYfyjB18UiNomlgYHNnFz2E1Qcrnkq1f9qQNNiyGYFddqoBtHr4hLdL01jYq1CzgPKCxhgrsegl7RGbVyLN9Wh.MkwoPKQbgSz8UuEmEpTw0wBG32Li8o5zLkPtozZZEm18Rv.5_im3i.yKg4mOISg0UA798flz9DwNLsCO0oDO2dVOEprOEMaiO0vYnzKgHkUebkEJplNOhotOxWYyTGHSp2yt.x7lA1YjvFNkInVnF5UfsvxOpCEHKdpbSxWC6qRGUVFATEdFy4mu_BbT8XENHz0zdOWGt68HnZ2IWXpd6q95Ppq3lO8.miIpszYEAkSrY5kf6PbrSyNv8CJl9fqCCsEr7O8iV4_aID.gnJLcAg_1fAF8BmJ2_YuOLUymjQofSytvq2nnW055nfesVJHp0HpN3jMBD.T070mySxpXLRu52pnjfjzBP6Trt5z7rNJMDvneekdHSmSOgs.l4tQm4cHeVPkXJnoRlJjMHuAqaAcygTHrgAhrIAplLuuDspSxKYx75ynvMIXJM_zOH59pFtaUMV_fiprpjg4laoPsLkdA3iQcs9f9G9HlgYVC5X38V_aLhjIHzdC14eSK8ObIwtk7h_PKnVZv8bPJI5_aps84.ihY6ZGBwzSiX.U61U7CtQ_hXOtUgWU2R0LVRaV0W70bdpJC_.hUkIdeOKxt7yWjZLLW_7sfnAerTYRJeG_rbhyD7Bx6L9dpleTBt.h706kY8GiCW4mKv9UObOoqPgbJ27kOFJuGcA89dILp80cGaOJn3PZo4.KcPKp.kT0Ny.5egGCVucjUI6.0tk6EW7Cu5UeQsdFE8WpsIa0UjEheoSdRWJVoFKflQYn1yEEInh0OV5Kv0hEnzMTaXjylTEO8QyXuthEBfZFdvZhDmwFxRLCByYzC.elXcL7iemnoy9i.spx0hgcw4Fk.ff9bBpEH3SpsA9QljdpkiyAQIMsGnFYHm4o3FnTPVYiC0LfTxjy9_ASrCoQ49PJICKeb8.y0TrFlw3sWNw9QnUzlNvJ8FTKCULjRRrIJEE_XZ4fFPS2v_HYPNwC2aLOJIjEf9VzDM0iMIFWFjWd1Eryir3sGW7VWNcqThsGs9_quxLPM7FbOgx1MIV_z3OEZTQvwXW26P6nPESU_k3s9D6SMPk9lhMU7IzV0S_VvujAOXMqkGfcngfCO9Pi1wu.yfaAb77WjYkiKzf.PdW7Dq2ukkW5IJxMiFhRsTXN7NwJju9RvPQjH301lDGyqzYe9Xi7Xfw.1bgSP9FXkJLLvTR6er1nfVW5fA',};var a = document.createElement('script');a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9aacbb72adcb1ec2';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,"\\/perspective\\/?__cf_chl_rt_tk=HK4PEpBMe2WxydimajWneJrAzHd6KKXlHCf1AQy1p9w-1765201830-1.0.1.1-b0mkCBVyv.vz6fxMfhjHiM8LX2RLdeROsa2wxKX5Gro"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>`
+  },
+  status: 403
+}
+⚠️ DRY RUN: Falling back to MOCK data for Menlo Perspectives
+Processing a16z News...
+Fetching https://a16z.com/news-content/...
+Length of HTML after cleanup: 196578
+Error fetching HTML for a16z News: GoogleGenerativeAIFetchError: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:434:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async makeRequest (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:403:9)
+    at async generateContent (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:867:22)
+    at async HtmlFetcher.fetch (/Applications/Anti-Gravity/vc-content-aggregator/dist/fetcher/html.js:44:28)
+    at async main (/Applications/Anti-Gravity/vc-content-aggregator/dist/index.js:44:24) {
+  status: 404,
+  statusText: 'Not Found',
+  errorDetails: undefined
+}
+⚠️ DRY RUN: Falling back to MOCK data for a16z News
+Total articles found: 10
+Categorizing articles...
+Error classifying "Mock Article 1 from BVP Atlas": GoogleGenerativeAIFetchError: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:434:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async makeRequest (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:403:9)
+    at async generateContent (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:867:22)
+    at async GeminiClassifier.categorize (/Applications/Anti-Gravity/vc-content-aggregator/dist/classifier/gemini.js:28:28)
+    at async main (/Applications/Anti-Gravity/vc-content-aggregator/dist/index.js:54:26) {
+  status: 404,
+  statusText: 'Not Found',
+  errorDetails: undefined
+}
+⚠️ DRY RUN: Mocking category for Mock Article 1 from BVP Atlas
+[Enterprise AI] Mock Article 1 from BVP Atlas
+Error classifying "Mock Article 2 from BVP Atlas": GoogleGenerativeAIFetchError: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:434:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async makeRequest (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:403:9)
+    at async generateContent (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:867:22)
+    at async GeminiClassifier.categorize (/Applications/Anti-Gravity/vc-content-aggregator/dist/classifier/gemini.js:28:28)
+    at async main (/Applications/Anti-Gravity/vc-content-aggregator/dist/index.js:54:26) {
+  status: 404,
+  statusText: 'Not Found',
+  errorDetails: undefined
+}
+⚠️ DRY RUN: Mocking category for Mock Article 2 from BVP Atlas
+[Enterprise AI] Mock Article 2 from BVP Atlas
+Error classifying "Mock Article 1 from Seed to Scale": GoogleGenerativeAIFetchError: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:434:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async makeRequest (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:403:9)
+    at async generateContent (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:867:22)
+    at async GeminiClassifier.categorize (/Applications/Anti-Gravity/vc-content-aggregator/dist/classifier/gemini.js:28:28)
+    at async main (/Applications/Anti-Gravity/vc-content-aggregator/dist/index.js:54:26) {
+  status: 404,
+  statusText: 'Not Found',
+  errorDetails: undefined
+}
+⚠️ DRY RUN: Mocking category for Mock Article 1 from Seed to Scale
+[Enterprise AI] Mock Article 1 from Seed to Scale
+Error classifying "Mock Article 2 from Seed to Scale": GoogleGenerativeAIFetchError: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:434:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async makeRequest (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:403:9)
+    at async generateContent (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:867:22)
+    at async GeminiClassifier.categorize (/Applications/Anti-Gravity/vc-content-aggregator/dist/classifier/gemini.js:28:28)
+    at async main (/Applications/Anti-Gravity/vc-content-aggregator/dist/index.js:54:26) {
+  status: 404,
+  statusText: 'Not Found',
+  errorDetails: undefined
+}
+⚠️ DRY RUN: Mocking category for Mock Article 2 from Seed to Scale
+[Enterprise AI] Mock Article 2 from Seed to Scale
+Error classifying "Mock Article 1 from Sequoia Stories": GoogleGenerativeAIFetchError: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:434:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async makeRequest (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:403:9)
+    at async generateContent (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:867:22)
+    at async GeminiClassifier.categorize (/Applications/Anti-Gravity/vc-content-aggregator/dist/classifier/gemini.js:28:28)
+    at async main (/Applications/Anti-Gravity/vc-content-aggregator/dist/index.js:54:26) {
+  status: 404,
+  statusText: 'Not Found',
+  errorDetails: undefined
+}
+⚠️ DRY RUN: Mocking category for Mock Article 1 from Sequoia Stories
+[Enterprise AI] Mock Article 1 from Sequoia Stories
+Error classifying "Mock Article 2 from Sequoia Stories": GoogleGenerativeAIFetchError: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:434:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async makeRequest (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:403:9)
+    at async generateContent (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:867:22)
+    at async GeminiClassifier.categorize (/Applications/Anti-Gravity/vc-content-aggregator/dist/classifier/gemini.js:28:28)
+    at async main (/Applications/Anti-Gravity/vc-content-aggregator/dist/index.js:54:26) {
+  status: 404,
+  statusText: 'Not Found',
+  errorDetails: undefined
+}
+⚠️ DRY RUN: Mocking category for Mock Article 2 from Sequoia Stories
+[Enterprise AI] Mock Article 2 from Sequoia Stories
+Error classifying "Mock Article 1 from Menlo Perspectives": GoogleGenerativeAIFetchError: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:434:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async makeRequest (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:403:9)
+    at async generateContent (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:867:22)
+    at async GeminiClassifier.categorize (/Applications/Anti-Gravity/vc-content-aggregator/dist/classifier/gemini.js:28:28)
+    at async main (/Applications/Anti-Gravity/vc-content-aggregator/dist/index.js:54:26) {
+  status: 404,
+  statusText: 'Not Found',
+  errorDetails: undefined
+}
+⚠️ DRY RUN: Mocking category for Mock Article 1 from Menlo Perspectives
+[Enterprise AI] Mock Article 1 from Menlo Perspectives
+Error classifying "Mock Article 2 from Menlo Perspectives": GoogleGenerativeAIFetchError: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:434:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async makeRequest (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:403:9)
+    at async generateContent (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:867:22)
+    at async GeminiClassifier.categorize (/Applications/Anti-Gravity/vc-content-aggregator/dist/classifier/gemini.js:28:28)
+    at async main (/Applications/Anti-Gravity/vc-content-aggregator/dist/index.js:54:26) {
+  status: 404,
+  statusText: 'Not Found',
+  errorDetails: undefined
+}
+⚠️ DRY RUN: Mocking category for Mock Article 2 from Menlo Perspectives
+[Enterprise AI] Mock Article 2 from Menlo Perspectives
+Error classifying "Mock Article 1 from a16z News": GoogleGenerativeAIFetchError: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:434:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async makeRequest (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:403:9)
+    at async generateContent (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:867:22)
+    at async GeminiClassifier.categorize (/Applications/Anti-Gravity/vc-content-aggregator/dist/classifier/gemini.js:28:28)
+    at async main (/Applications/Anti-Gravity/vc-content-aggregator/dist/index.js:54:26) {
+  status: 404,
+  statusText: 'Not Found',
+  errorDetails: undefined
+}
+⚠️ DRY RUN: Mocking category for Mock Article 1 from a16z News
+[Enterprise AI] Mock Article 1 from a16z News
+Error classifying "Mock Article 2 from a16z News": GoogleGenerativeAIFetchError: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:434:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async makeRequest (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:403:9)
+    at async generateContent (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/@google/generative-ai/dist/index.js:867:22)
+    at async GeminiClassifier.categorize (/Applications/Anti-Gravity/vc-content-aggregator/dist/classifier/gemini.js:28:28)
+    at async main (/Applications/Anti-Gravity/vc-content-aggregator/dist/index.js:54:26) {
+  status: 404,
+  statusText: 'Not Found',
+  errorDetails: undefined
+}
+⚠️ DRY RUN: Mocking category for Mock Article 2 from a16z News
+[Enterprise AI] Mock Article 2 from a16z News
+Pushing to Google Sheets...
+Creating new sheet for category: Enterprise AI...
+Failed to add rows for category Enterprise AI GaxiosError: The caller does not have permission
+    at Gaxios._request (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/gaxios/build/cjs/src/gaxios.js:155:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async JWT.requestAsync (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/google-auth-library/build/src/auth/oauth2client.js:463:20)
+    at async createAPIRequestAsync (/Applications/Anti-Gravity/vc-content-aggregator/node_modules/googleapis-common/build/src/apirequest.js:308:25)
+    at async SheetService.getOrCreateSheetId (/Applications/Anti-Gravity/vc-content-aggregator/dist/sheets/client.js:75:26)
+    at async SheetService.addRows (/Applications/Anti-Gravity/vc-content-aggregator/dist/sheets/client.js:42:39)
+    at async main (/Applications/Anti-Gravity/vc-content-aggregator/dist/index.js:60:5) {
+  config: {
+    url: URL {
+      href: 'https://sheets.googleapis.com/v4/spreadsheets?fields=spreadsheetId',
+      origin: 'https://sheets.googleapis.com',
+      protocol: 'https:',
+      username: '',
+      password: '',
+      host: 'sheets.googleapis.com',
+      hostname: 'sheets.googleapis.com',
+      port: '',
+      pathname: '/v4/spreadsheets',
+      search: '?fields=spreadsheetId',
+      searchParams: URLSearchParams { 'fields' => 'spreadsheetId' },
+      hash: ''
+    },
+    method: 'POST',
+    apiVersion: '',
+    userAgentDirectives: [ [Object] ],
+    paramsSerializer: [Function (anonymous)],
+    data: { properties: [Object] },
+    headers: Headers {
+      'accept-encoding': 'gzip',
+      authorization: '<<REDACTED> - See `errorRedactor` option in `gaxios` for configuration>.',
+      'user-agent': 'google-api-nodejs-client/8.0.1 (gzip)',
+      'x-goog-api-client': 'gdcl/8.0.1 gl-node/24.11.1',
+      'content-type': 'application/json'
+    },
+    params: { fields: 'spreadsheetId' },
+    validateStatus: [Function (anonymous)],
+    retry: true,
+    body: '{"properties":{"title":"VC_Aggregator_Enterprise_AI"}}',
+    responseType: 'unknown',
+    errorRedactor: [Function: defaultErrorRedactor],
+    duplex: 'half',
+    retryConfig: {
+      currentRetryAttempt: 0,
+      retry: 3,
+      httpMethodsToRetry: [Array],
+      noResponseRetries: 2,
+      retryDelayMultiplier: 2,
+      timeOfFirstRequest: 1765201835248,
+      totalTimeout: 9007199254740991,
+      maxRetryDelay: 9007199254740991,
+      statusCodesToRetry: [Array]
+    }
+  },
+  response: Response {
+    size: 0,
+    data: { error: [Object] },
+    config: {
+      url: URL {},
+      method: 'POST',
+      apiVersion: '',
+      userAgentDirectives: [Array],
+      paramsSerializer: [Function (anonymous)],
+      data: [Object],
+      headers: Headers {
+        'accept-encoding': 'gzip',
+        authorization: '<<REDACTED> - See `errorRedactor` option in `gaxios` for configuration>.',
+        'user-agent': 'google-api-nodejs-client/8.0.1 (gzip)',
+        'x-goog-api-client': 'gdcl/8.0.1 gl-node/24.11.1',
+        'content-type': 'application/json'
+      },
+      params: [Object],
+      validateStatus: [Function (anonymous)],
+      retry: true,
+      body: '{"properties":{"title":"VC_Aggregator_Enterprise_AI"}}',
+      responseType: 'unknown',
+      errorRedactor: [Function: defaultErrorRedactor],
+      duplex: 'half'
+    },
+    Symbol(Body internals): {
+      body: [Gunzip],
+      stream: [Gunzip],
+      boundary: null,
+      disturbed: true,
+      error: null
+    },
+    Symbol(Response internals): {
+      type: 'default',
+      url: 'https://sheets.googleapis.com/v4/spreadsheets?fields=spreadsheetId',
+      status: 403,
+      statusText: 'Forbidden',
+      headers: [Object],
+      counter: 0,
+      highWaterMark: 16384
+    }
+  },
+  code: 403,
+  status: 403,
+  error: undefined,
+  Symbol(gaxios-gaxios-error): '7.1.3',
+  [cause]: {
+    message: 'The caller does not have permission',
+    code: 403,
+    status: 'PERMISSION_DENIED',
+    errors: [ [Object] ]
+  }
+}
+Done!

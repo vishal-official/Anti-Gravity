@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+service-account.json
+data/*.json
+*.log
+.DS_Store
+debug_output*.txt

@@ -1,0 +1,27 @@
+[
+    {
+        "name": "BVP Atlas",
+        "url": "https://www.bvp.com/atlas",
+        "type": "html"
+    },
+    {
+        "name": "Seed to Scale",
+        "url": "https://www.seedtoscale.com/",
+        "type": "html"
+    },
+    {
+        "name": "Sequoia Stories",
+        "url": "https://www.sequoiacap.com/stories/?_story-category=perspective",
+        "type": "html"
+    },
+    {
+        "name": "Menlo Perspectives",
+        "url": "https://menlovc.com/perspective/",
+        "type": "html"
+    },
+    {
+        "name": "a16z News",
+        "url": "https://a16z.com/news-content/",
+        "type": "html"
+    }
+]
